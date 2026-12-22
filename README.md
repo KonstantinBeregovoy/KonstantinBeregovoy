@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Konstantin Beregovoy
 
-<!--
-**KonstantinBeregovoy/KonstantinBeregovoy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Tech Lead. React, design systems.
+15+ years in frontend. Author of CSS Unit Rulebook.
 
-Here are some ideas to get you started:
+## Projects
+- [Bereg DS](https://github.com/KonstantinBeregovoy/bereg-ds) · [ds.bereg.dev](https://ds.bereg.dev)
+- [Plain A11y](https://github.com/KonstantinBeregovoy/plain-a11y) · browser extension
+- [HDR Glow](https://github.com/KonstantinBeregovoy/hdr-glow)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Links
+- Website: [bereg.dev](https://bereg.dev)
+- LinkedIn: [LINK](https://www.linkedin.com/in/konstantin-beregovoy)
+
+)
