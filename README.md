@@ -11,5 +11,3 @@ Frontend Tech Lead. React, design systems.
 ## Links
 - Website: [bereg.dev](https://bereg.dev)
 - LinkedIn: [LINK](https://www.linkedin.com/in/konstantin-beregovoy)
-
-)
